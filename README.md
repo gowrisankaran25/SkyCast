@@ -28,7 +28,7 @@ skycast_weather_dashboard/
 4. Try an invalid city and disconnect the network to test error handling.
 
 ## Deploy to GitHub Pages
-The included GitHub Actions workflow deploys the site automatically whenever changes are pushed to `main`, or when manually triggered from the Actions tab. The deployed site is available at `https://gowrisankaran25.github.io/SkyCast/` after the first successful workflow run.
+For the first deployment, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The included workflow deploys the site automatically whenever changes are pushed to `main`, or when manually triggered from the Actions tab. The deployed site is available at `https://gowrisankaran25.github.io/SkyCast/` after the first successful workflow run.
 
 ## API endpoints
 - Geocoding: https://geocoding-api.open-meteo.com/v1/search
