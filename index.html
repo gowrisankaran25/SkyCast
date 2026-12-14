@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Live weather dashboard with city search and hourly forecast.">
+<title>SkyCast — Weather Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css"><script src="assets/app.js" defer></script>
+</head>
+<body><main class="shell">
+<header class="topbar"><a class="brand" href="#">☀ skycast<span>.</span></a><div class="top-note"><i></i> LIVE WEATHER</div></header>
+<section class="intro"><p class="eyebrow">YOUR WEATHER, IN A CLEARER VIEW</p><h1>Forecast for <span>anywhere.</span></h1><p class="subhead">Search a city to explore current conditions and the next hours ahead.</p></section>
+<form id="search-form" class="searchbar" role="search"><span class="search-icon" aria-hidden="true">⌕</span><label class="sr-only" for="city-input">Search city</label><input id="city-input" type="search" placeholder="Search city, e.g. Chennai" autocomplete="off" required><button id="search-button"><span>Search</span><b>↗</b></button></form>
+<div class="quick-cities"><span>Try:</span><button type="button" class="city-chip" data-city="Chennai">Chennai</button><button type="button" class="city-chip" data-city="London">London</button><button type="button" class="city-chip" data-city="Tokyo">Tokyo</button><button type="button" class="city-chip" data-city="New York">New York</button></div>
+<div id="status" class="status" role="status" aria-live="polite">Loading weather for Chennai…</div>
+<section id="weather-panel" hidden aria-label="Weather information">
+<div class="weather-main card"><div class="location-row"><div><p class="eyebrow">CURRENT LOCATION</p><h2 id="location-name">—</h2><p id="local-time" class="muted">—</p></div><div id="weather-icon" class="weather-icon" aria-hidden="true">☀️</div></div>
+<div class="temperature-row"><div class="temperature"><span id="temperature">—</span><sup>°C</sup></div><div><p id="condition" class="condition">—</p><p class="muted">Feels like <strong id="feels-like">—</strong>°C</p></div></div>
+<div class="sunline"><span>☀ Sunrise <strong id="sunrise">—</strong></span><span>☾ Sunset <strong id="sunset">—</strong></span></div></div>
+<div class="metrics-grid">
+<article class="metric card"><div class="metric-heading">◌ &nbsp; Humidity</div><p class="metric-value"><span id="humidity">—</span><small>%</small></p><p class="metric-foot">Relative humidity</p></article>
+<article class="metric card"><div class="metric-heading">↝ &nbsp; Wind speed</div><p class="metric-value"><span id="wind">—</span><small>km/h</small></p><p id="wind-direction" class="metric-foot">Wind conditions</p></article>
+<article class="metric card"><div class="metric-heading">☂ &nbsp; Precipitation</div><p class="metric-value"><span id="precipitation">—</span><small>mm</small></p><p class="metric-foot">Current hour</p></article>
+<article class="metric card"><div class="metric-heading">✧ &nbsp; UV index</div><p class="metric-value"><span id="uv-index">—</span></p><p id="uv-level" class="metric-foot">Current UV level</p></article></div>
+<section class="forecast-section card"><div class="section-heading"><div><p class="eyebrow">COMING UP</p><h3>Next 6 hours</h3></div><span class="forecast-label">HOURLY FORECAST</span></div><div id="hourly-forecast" class="hourly-list"></div></section>
+<p id="updated-at" class="updated"></p></section>
+<footer><span>Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></span><span>Made for curious skies ✦</span></footer>
+</main></body></html>
